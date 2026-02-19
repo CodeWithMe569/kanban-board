@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <!-- add input and a dropdown to select a kanban column with a button -->
+         <section class="input">
+            <input type="text" id="task-input" placeholder="Enter a task">
+            <select id="status-select">
+                <option value="todo">TODO</option>
+                <option value="doing">DOING</option>
+                <option value="done">DONE</option>
+            </select>
+            <button id="add-task-btn">Add Task</button>
+         </section>
+        <section class="kanban-board" id="kanban-board">
+            <section class="board kanban-column" data-status="todo">
+                <p class="title kanban-column-header">TODO</p>
+                <div class="task-container"></div>
+            </section>
+            <section class="board kanban-column" data-status="doing">
+                <p class="title kanban-column-header">DOING</p>
+                <div class="task-container"></div>
+            </section>
+            <section class="board kanban-column" data-status="done">
+                <p class="title kanban-column-header">DONE</p>
+                <div class="task-container"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
